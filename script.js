@@ -53,9 +53,13 @@ function crest(team) {
 
 const findPlayer = name => state.players.find(p => p.name === name) || null;
 
+// Fotos recortadas (WebP con fondo transparente): llevan el fondo de marca "Alianza Lima".
+const isCutout = p => /\.webp$/i.test(p?.photo || "");
+const CUT_BG = `<span class="cut-bg" aria-hidden="true"><span>ALIANZA</span><span>LIMA</span><span>ALIANZA</span><span>LIMA</span><span>ALIANZA</span></span>`;
+
 function face(p, cls = "face") {
     return p?.photo
-        ? `<span class="${cls}"><img src="${esc(p.photo)}" alt="" loading="lazy" decoding="async" width="48" height="48"></span>`
+        ? `<span class="${cls}${isCutout(p) ? " cutout" : ""}"><img src="${esc(p.photo)}" alt="" loading="lazy" decoding="async" width="48" height="48"></span>`
         : `<span class="${cls} face-txt" aria-hidden="true">${esc(initials(p?.name || "?"))}</span>`;
 }
 
@@ -213,8 +217,8 @@ function newsLead(a) {
 function playerCard(p) {
     return `
     <a class="pc" href="#/jugador/${p.slug}">
-        <span class="pc-ph ${p.photo ? "" : "pc-none"}">
-            ${p.photo ? `<img src="${esc(p.photo)}" alt="" loading="lazy" decoding="async" width="480" height="480">`
+        <span class="pc-ph ${p.photo ? "" : "pc-none"}${isCutout(p) ? " cutout" : ""}">
+            ${p.photo ? `${isCutout(p) ? CUT_BG : ""}<img src="${esc(p.photo)}" alt="" loading="lazy" decoding="async" width="640" height="800">`
                       : `<span class="pc-big" aria-hidden="true">${p.number ?? esc(initials(p.name))}</span>`}
         </span>
         <span class="pc-tx">
@@ -489,8 +493,8 @@ function viewPlayer(slug) {
     <article class="wrap page profile">
         <a class="back" href="#/plantel"><svg class="arr arr-l" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H4M7.5 4.5 4 8l3.5 3.5"/></svg>Plantel</a>
         <div class="profile-top">
-            <div class="profile-ph ${p.photo ? "" : "pc-none"}">
-                ${p.photo ? `<img src="${esc(p.photo)}" alt="${esc(p.name)}" width="480" height="480" decoding="async">`
+            <div class="profile-ph ${p.photo ? "" : "pc-none"}${isCutout(p) ? " cutout" : ""}">
+                ${p.photo ? `${isCutout(p) ? CUT_BG : ""}<img src="${esc(p.photo)}" alt="${esc(p.name)}" width="640" height="800" decoding="async">`
                           : `<span class="pc-big" aria-hidden="true">${p.number ?? esc(initials(p.name))}</span>`}
             </div>
             <div class="profile-id">

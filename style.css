@@ -731,3 +731,27 @@ a.person:hover strong { text-decoration: underline; text-underline-offset: 3px; 
 .kv dd { font-family: var(--font-score); font-size: 19px; font-variant-numeric: tabular-nums; }
 .val small { font-size: 12px; font-weight: 500; color: var(--muted); margin-left: 2px; }
 @media (max-width: 900px) { .numbers-grid { grid-template-columns: 1fr; } }
+
+/* ---------- fotos recortadas sobre fondo de marca "Alianza Lima" ---------- */
+.pc-ph { aspect-ratio: 4 / 5; }
+.cutout {
+    position: relative; isolation: isolate; overflow: hidden; container-type: inline-size;
+    background:
+        radial-gradient(120% 80% at 50% 18%, #2a4fae 0%, transparent 62%),
+        repeating-linear-gradient(90deg, rgba(255,255,255,.045) 0 10%, transparent 10% 20%),
+        linear-gradient(180deg, #16307a 0%, #0b1838 100%);
+}
+.cut-bg {
+    position: absolute; inset: 3% 0 auto; z-index: 0; display: grid; justify-items: center;
+    font-family: var(--font-score); font-weight: 700; text-transform: uppercase; line-height: .86;
+    font-size: 17cqi; letter-spacing: .01em; white-space: nowrap; pointer-events: none; user-select: none;
+}
+.cut-bg span { color: transparent; -webkit-text-stroke: 1px rgba(255,255,255,.3); }
+.cut-bg span:nth-child(2) { color: rgba(255,255,255,.16); -webkit-text-stroke: 0; }
+.cut-bg span:nth-child(4) { color: rgba(255,255,255,.06); -webkit-text-stroke: 0; }
+.cutout::after { content: ""; position: absolute; inset: auto 0 0; height: 22%; z-index: 2; background: linear-gradient(180deg, transparent, rgba(11,24,56,.55)); pointer-events: none; }
+.cutout img { position: relative; z-index: 1; object-fit: cover; object-position: 50% 0; filter: drop-shadow(0 10px 24px rgba(0,0,0,.35)); }
+.profile-ph.cutout { aspect-ratio: 4 / 5; }
+.profile-ph.cutout .cut-bg { font-size: 17cqi; }
+.face.cutout { background: linear-gradient(180deg, #2a4fae, #0b1838); }
+.face.cutout img { object-position: 50% 8%; }
