@@ -1,0 +1,25 @@
+# Fuentes con licencia: nunca se publican (Pirulen solo como logo en SVG)
+FUENTES/
+
+# Respaldos, versiones anteriores y archivos de trabajo
+_otra-version-anterior/
+_respaldo-*/
+outputs/
+tmp/
+img/
+node_modules/
+.taste-skill/
+.agents/
+.claude/settings.local.json
+scripts/__pycache__/
+shots/
+
+# Borradores de redacción y fotos originales (la web usa las copias de images/opt)
+redaccion/
+images/noticias/
+images/*.png
+images/*.jpg
+
+# Enlaces a archivos privados de Google Drive
+data/drive-stats-sheet.json
+data/excel-source.json

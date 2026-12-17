@@ -1,0 +1,33 @@
+{
+  "source": "Rendimiento AUTO Alianza Lima 2026",
+  "updatedAt": "2026-02-28T02:14:28.289Z",
+  "teamPerformance": {
+    "total": { "played": 6, "wins": 3, "draws": 2, "losses": 1, "goalsFor": 6, "goalsAgainst": 4 },
+    "Liga 1": { "played": 4, "wins": 3, "draws": 1, "losses": 0, "goalsFor": 5, "goalsAgainst": 2 },
+    "Libertadores": { "played": 2, "wins": 0, "draws": 1, "losses": 1, "goalsFor": 1, "goalsAgainst": 2 }
+  },
+  "topScorers": [
+    { "player": "Paolo Guerrero", "position": "Delantero Centro", "goals": 2 },
+    { "player": "Renzo Garcés", "position": "Defensa Central", "goals": 1 },
+    { "player": "Alan Cantero", "position": "Volante Ofensivo", "goals": 1 },
+    { "player": "Luis Advíncula", "position": "Lateral Derecho", "goals": 1 }
+  ],
+  "rankings": {
+    "goles": [
+      { "player": "Paolo Guerrero", "position": "Delantero Centro", "goals": 2, "assists": 0, "goalAssist": 2, "minutes": 365 },
+      { "player": "Renzo Garcés", "position": "Defensa Central", "goals": 1, "assists": 0, "goalAssist": 1, "minutes": 540 },
+      { "player": "Alan Cantero", "position": "Volante Ofensivo", "goals": 1, "assists": 0, "goalAssist": 1, "minutes": 303 },
+      { "player": "Luis Advíncula", "position": "Lateral Derecho", "goals": 1, "assists": 0, "goalAssist": 1, "minutes": 450 }
+    ],
+    "asistencias": [
+      { "player": "Eryc Castillo", "position": "Extremo", "goals": 0, "assists": 1, "goalAssist": 1, "minutes": 451 }
+    ],
+    "ga": [
+      { "player": "Paolo Guerrero", "position": "Delantero Centro", "goals": 2, "assists": 0, "goalAssist": 2, "minutes": 365 },
+      { "player": "Renzo Garcés", "position": "Defensa Central", "goals": 1, "assists": 0, "goalAssist": 1, "minutes": 540 },
+      { "player": "Eryc Castillo", "position": "Extremo", "goals": 0, "assists": 1, "goalAssist": 1, "minutes": 451 },
+      { "player": "Luis Advíncula", "position": "Lateral Derecho", "goals": 1, "assists": 0, "goalAssist": 1, "minutes": 450 },
+      { "player": "Alan Cantero", "position": "Volante Ofensivo", "goals": 1, "assists": 0, "goalAssist": 1, "minutes": 303 }
+    ]
+  }
+}

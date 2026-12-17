@@ -1,0 +1,20 @@
+{
+  "current": "2027",
+  "phase": "Pretemporada",
+  "seasons": {
+    "2027": {
+      "label": "Temporada 2027",
+      "status": "Por iniciar",
+      "summary": "La Liga 1 2027 todavía no empieza. La tabla, los resultados y los líderes aparecen aquí con la primera fecha.",
+      "competitions": [
+        { "name": "Liga 1 2027", "status": "Calendario por confirmar" },
+        { "name": "Copa internacional 2027", "status": "Por confirmar" }
+      ]
+    },
+    "2026": {
+      "label": "Temporada 2026",
+      "status": "Archivo",
+      "summary": "Terminó primero en el Apertura con 40 puntos y una sola derrota. Eliminado en la primera ronda de la Libertadores."
+    }
+  }
+}

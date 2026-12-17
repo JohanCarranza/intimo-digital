@@ -1,0 +1,1614 @@
+{
+  "source": "Sofascore y datos propios",
+  "updatedAt": "2026-12-15T12:00:00.000Z",
+  "note": "Temporada 2026 completa: Apertura, Clausura, tabla anual y final.",
+  "tables": {
+    "acumulada": {
+      "title": "Tabla anual / acumulada",
+      "competition": "Liga 1 2026",
+      "updatedLabel": "Fase regular terminada. Alianza Lima ganó la final ante Universitario.",
+      "rows": [
+        {
+          "position": 1,
+          "team": "Alianza Lima",
+          "played": 34,
+          "wins": 21,
+          "draws": 9,
+          "losses": 4,
+          "goalDifference": "+35",
+          "points": 72,
+          "goals": "59:24",
+          "last5": [
+            "W",
+            "D",
+            "W",
+            "W",
+            "D"
+          ],
+          "zone": "Copa Libertadores"
+        },
+        {
+          "position": 2,
+          "team": "Universitario",
+          "played": 34,
+          "wins": 17,
+          "draws": 10,
+          "losses": 7,
+          "goalDifference": "+17",
+          "points": 61,
+          "goals": "60:43",
+          "last5": [
+            "W",
+            "D",
+            "L",
+            "D",
+            "W"
+          ],
+          "zone": "Copa Libertadores"
+        },
+        {
+          "position": 3,
+          "team": "FBC Melgar",
+          "played": 34,
+          "wins": 16,
+          "draws": 10,
+          "losses": 8,
+          "goalDifference": "+18",
+          "points": 58,
+          "goals": "57:39",
+          "last5": [
+            "W",
+            "D",
+            "W",
+            "D",
+            "W"
+          ],
+          "zone": "Libertadores (fase previa)"
+        },
+        {
+          "position": 4,
+          "team": "Deportivo Garcilaso",
+          "played": 34,
+          "wins": 16,
+          "draws": 8,
+          "losses": 10,
+          "goalDifference": "+15",
+          "points": 56,
+          "goals": "52:37",
+          "last5": [
+            "W",
+            "W",
+            "W",
+            "D",
+            "W"
+          ],
+          "zone": "Libertadores (fase previa)"
+        },
+        {
+          "position": 5,
+          "team": "Sporting Cristal",
+          "played": 34,
+          "wins": 16,
+          "draws": 6,
+          "losses": 12,
+          "goalDifference": "+18",
+          "points": 54,
+          "goals": "67:49",
+          "last5": [
+            "D",
+            "D",
+            "L",
+            "W",
+            "L"
+          ],
+          "zone": "Copa Sudamericana"
+        },
+        {
+          "position": 6,
+          "team": "Sport Huancayo",
+          "played": 34,
+          "wins": 16,
+          "draws": 5,
+          "losses": 13,
+          "goalDifference": "+2",
+          "points": 53,
+          "goals": "52:50",
+          "last5": [
+            "L",
+            "W",
+            "L",
+            "D",
+            "L"
+          ],
+          "zone": "Copa Sudamericana"
+        },
+        {
+          "position": 7,
+          "team": "Cusco FC",
+          "played": 34,
+          "wins": 16,
+          "draws": 4,
+          "losses": 14,
+          "goalDifference": "-1",
+          "points": 52,
+          "goals": "48:49",
+          "last5": [
+            "D",
+            "D",
+            "L",
+            "W",
+            "W"
+          ],
+          "zone": "Copa Sudamericana"
+        },
+        {
+          "position": 8,
+          "team": "Cienciano",
+          "played": 34,
+          "wins": 15,
+          "draws": 5,
+          "losses": 14,
+          "goalDifference": "+5",
+          "points": 50,
+          "goals": "55:50",
+          "last5": [
+            "W",
+            "W",
+            "L",
+            "D",
+            "W"
+          ],
+          "zone": "Copa Sudamericana"
+        },
+        {
+          "position": 9,
+          "team": "Alianza Atlético",
+          "played": 34,
+          "wins": 14,
+          "draws": 8,
+          "losses": 12,
+          "goalDifference": "+1",
+          "points": 50,
+          "goals": "50:49",
+          "last5": [
+            "W",
+            "L",
+            "W",
+            "D",
+            "L"
+          ]
+        },
+        {
+          "position": 10,
+          "team": "Los Chankas",
+          "played": 34,
+          "wins": 13,
+          "draws": 9,
+          "losses": 12,
+          "goalDifference": "-14",
+          "points": 48,
+          "goals": "43:57",
+          "last5": [
+            "L",
+            "D",
+            "W",
+            "L",
+            "D"
+          ]
+        },
+        {
+          "position": 11,
+          "team": "Sport Boys",
+          "played": 34,
+          "wins": 12,
+          "draws": 11,
+          "losses": 11,
+          "goalDifference": "+2",
+          "points": 43,
+          "goals": "40:38",
+          "last5": [
+            "L",
+            "D",
+            "W",
+            "D",
+            "W"
+          ]
+        },
+        {
+          "position": 12,
+          "team": "Juan Pablo II College",
+          "played": 34,
+          "wins": 11,
+          "draws": 9,
+          "losses": 14,
+          "goalDifference": "-11",
+          "points": 42,
+          "goals": "50:61",
+          "last5": [
+            "L",
+            "L",
+            "L",
+            "D",
+            "L"
+          ]
+        },
+        {
+          "position": 13,
+          "team": "Comerciantes Unidos",
+          "played": 34,
+          "wins": 8,
+          "draws": 14,
+          "losses": 12,
+          "goalDifference": "-3",
+          "points": 38,
+          "goals": "47:50",
+          "last5": [
+            "L",
+            "D",
+            "L",
+            "D",
+            "L"
+          ]
+        },
+        {
+          "position": 14,
+          "team": "Atlético Grau",
+          "played": 34,
+          "wins": 10,
+          "draws": 7,
+          "losses": 17,
+          "goalDifference": "-10",
+          "points": 37,
+          "goals": "33:43",
+          "last5": [
+            "L",
+            "L",
+            "W",
+            "L",
+            "W"
+          ]
+        },
+        {
+          "position": 15,
+          "team": "Deportivo Moquegua",
+          "played": 34,
+          "wins": 8,
+          "draws": 9,
+          "losses": 17,
+          "goalDifference": "-20",
+          "points": 33,
+          "goals": "29:49",
+          "last5": [
+            "L",
+            "D",
+            "L",
+            "D",
+            "L"
+          ]
+        },
+        {
+          "position": 16,
+          "team": "ADT",
+          "played": 34,
+          "wins": 7,
+          "draws": 12,
+          "losses": 15,
+          "goalDifference": "-12",
+          "points": 32,
+          "goals": "38:50",
+          "last5": [
+            "W",
+            "D",
+            "W",
+            "L",
+            "L"
+          ]
+        },
+        {
+          "position": 17,
+          "team": "FC Cajamarca",
+          "played": 34,
+          "wins": 8,
+          "draws": 7,
+          "losses": 19,
+          "goalDifference": "-24",
+          "points": 29,
+          "goals": "46:70",
+          "last5": [
+            "W",
+            "W",
+            "W",
+            "D",
+            "D"
+          ],
+          "zone": "Descenso"
+        },
+        {
+          "position": 18,
+          "team": "UTC",
+          "played": 34,
+          "wins": 6,
+          "draws": 9,
+          "losses": 19,
+          "goalDifference": "-18",
+          "points": 17,
+          "goals": "43:61",
+          "last5": [
+            "L",
+            "L",
+            "L",
+            "D",
+            "D"
+          ],
+          "zone": "Descenso"
+        }
+      ]
+    },
+    "apertura": {
+      "title": "Torneo Apertura",
+      "competition": "Liga 1 2026",
+      "updatedLabel": "Apertura terminado. Campeón: Alianza Lima.",
+      "rows": [
+        {
+          "position": 1,
+          "team": "Alianza Lima",
+          "played": 17,
+          "wins": 12,
+          "draws": 4,
+          "losses": 1,
+          "goalDifference": "+22",
+          "points": 40,
+          "goals": "30:8",
+          "last5": [
+            "W",
+            "D",
+            "W",
+            "W",
+            "D"
+          ]
+        },
+        {
+          "position": 2,
+          "team": "Los Chankas",
+          "played": 17,
+          "wins": 10,
+          "draws": 4,
+          "losses": 3,
+          "goalDifference": "+4",
+          "points": 34,
+          "goals": "25:21",
+          "last5": [
+            "L",
+            "D",
+            "W",
+            "L",
+            "D"
+          ]
+        },
+        {
+          "position": 3,
+          "team": "Cienciano",
+          "played": 17,
+          "wins": 10,
+          "draws": 3,
+          "losses": 4,
+          "goalDifference": "+12",
+          "points": 33,
+          "goals": "34:22",
+          "last5": [
+            "W",
+            "W",
+            "L",
+            "D",
+            "W"
+          ]
+        },
+        {
+          "position": 4,
+          "team": "Universitario",
+          "played": 17,
+          "wins": 8,
+          "draws": 5,
+          "losses": 4,
+          "goalDifference": "+9",
+          "points": 29,
+          "goals": "24:15",
+          "last5": [
+            "W",
+            "D",
+            "L",
+            "D",
+            "W"
+          ]
+        },
+        {
+          "position": 5,
+          "team": "FBC Melgar",
+          "played": 17,
+          "wins": 8,
+          "draws": 4,
+          "losses": 5,
+          "goalDifference": "+9",
+          "points": 28,
+          "goals": "29:20",
+          "last5": [
+            "W",
+            "D",
+            "W",
+            "D",
+            "W"
+          ]
+        },
+        {
+          "position": 6,
+          "team": "Cusco FC",
+          "played": 17,
+          "wins": 8,
+          "draws": 3,
+          "losses": 6,
+          "goalDifference": "-3",
+          "points": 27,
+          "goals": "21:24",
+          "last5": [
+            "D",
+            "D",
+            "L",
+            "W",
+            "W"
+          ]
+        },
+        {
+          "position": 7,
+          "team": "Deportivo Garcilaso",
+          "played": 17,
+          "wins": 7,
+          "draws": 5,
+          "losses": 5,
+          "goalDifference": "+3",
+          "points": 26,
+          "goals": "21:18",
+          "last5": [
+            "W",
+            "W",
+            "W",
+            "D",
+            "W"
+          ]
+        },
+        {
+          "position": 8,
+          "team": "Alianza Atlético",
+          "played": 17,
+          "wins": 5,
+          "draws": 6,
+          "losses": 6,
+          "goalDifference": "+2",
+          "points": 21,
+          "goals": "20:18",
+          "last5": [
+            "W",
+            "L",
+            "W",
+            "D",
+            "L"
+          ]
+        },
+        {
+          "position": 9,
+          "team": "Comerciantes Unidos",
+          "played": 17,
+          "wins": 5,
+          "draws": 6,
+          "losses": 6,
+          "goalDifference": "-2",
+          "points": 21,
+          "goals": "18:20",
+          "last5": [
+            "L",
+            "D",
+            "L",
+            "D",
+            "L"
+          ]
+        },
+        {
+          "position": 10,
+          "team": "ADT",
+          "played": 17,
+          "wins": 5,
+          "draws": 5,
+          "losses": 7,
+          "goalDifference": "+1",
+          "points": 20,
+          "goals": "22:21",
+          "last5": [
+            "W",
+            "D",
+            "W",
+            "L",
+            "L"
+          ]
+        },
+        {
+          "position": 11,
+          "team": "Sport Boys",
+          "played": 17,
+          "wins": 5,
+          "draws": 5,
+          "losses": 7,
+          "goalDifference": "-4",
+          "points": 20,
+          "goals": "15:19",
+          "last5": [
+            "L",
+            "D",
+            "W",
+            "D",
+            "W"
+          ]
+        },
+        {
+          "position": 12,
+          "team": "Sporting Cristal",
+          "played": 17,
+          "wins": 5,
+          "draws": 4,
+          "losses": 8,
+          "goalDifference": "-2",
+          "points": 19,
+          "goals": "28:30",
+          "last5": [
+            "D",
+            "D",
+            "L",
+            "W",
+            "L"
+          ]
+        },
+        {
+          "position": 13,
+          "team": "Deportivo Moquegua",
+          "played": 17,
+          "wins": 5,
+          "draws": 3,
+          "losses": 9,
+          "goalDifference": "-7",
+          "points": 18,
+          "goals": "17:24",
+          "last5": [
+            "L",
+            "D",
+            "L",
+            "D",
+            "L"
+          ]
+        },
+        {
+          "position": 14,
+          "team": "FC Cajamarca",
+          "played": 17,
+          "wins": 4,
+          "draws": 5,
+          "losses": 8,
+          "goalDifference": "-5",
+          "points": 17,
+          "goals": "23:28",
+          "last5": [
+            "W",
+            "W",
+            "W",
+            "D",
+            "D"
+          ]
+        },
+        {
+          "position": 15,
+          "team": "Atlético Grau",
+          "played": 17,
+          "wins": 4,
+          "draws": 4,
+          "losses": 9,
+          "goalDifference": "-6",
+          "points": 16,
+          "goals": "12:18",
+          "last5": [
+            "L",
+            "L",
+            "W",
+            "L",
+            "W"
+          ]
+        },
+        {
+          "position": 16,
+          "team": "Sport Huancayo",
+          "played": 17,
+          "wins": 4,
+          "draws": 4,
+          "losses": 9,
+          "goalDifference": "-10",
+          "points": 16,
+          "goals": "21:31",
+          "last5": [
+            "L",
+            "W",
+            "L",
+            "D",
+            "L"
+          ]
+        },
+        {
+          "position": 17,
+          "team": "Juan Pablo II College",
+          "played": 17,
+          "wins": 4,
+          "draws": 4,
+          "losses": 9,
+          "goalDifference": "-18",
+          "points": 16,
+          "goals": "22:40",
+          "last5": [
+            "L",
+            "L",
+            "L",
+            "D",
+            "L"
+          ]
+        },
+        {
+          "position": 18,
+          "team": "UTC",
+          "played": 17,
+          "wins": 4,
+          "draws": 6,
+          "losses": 7,
+          "goalDifference": "-5",
+          "points": 13,
+          "goals": "21:26",
+          "last5": [
+            "L",
+            "L",
+            "L",
+            "D",
+            "D"
+          ]
+        }
+      ]
+    },
+    "clausura": {
+      "title": "Torneo Clausura",
+      "competition": "Liga 1 2026",
+      "updatedLabel": "Clausura terminado. Campeón: Sport Huancayo.",
+      "rows": [
+        {
+          "position": 1,
+          "team": "Sport Huancayo",
+          "played": 17,
+          "wins": 12,
+          "draws": 1,
+          "losses": 4,
+          "goalDifference": "+12",
+          "points": 37,
+          "goals": "31:19",
+          "last5": [
+            "W",
+            "L",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        {
+          "position": 2,
+          "team": "Sporting Cristal",
+          "played": 17,
+          "wins": 11,
+          "draws": 2,
+          "losses": 4,
+          "goalDifference": "+20",
+          "points": 35,
+          "goals": "39:19",
+          "last5": [
+            "L",
+            "W",
+            "W",
+            "D",
+            "W"
+          ]
+        },
+        {
+          "position": 3,
+          "team": "Alianza Lima",
+          "played": 17,
+          "wins": 9,
+          "draws": 5,
+          "losses": 3,
+          "goalDifference": "+13",
+          "points": 32,
+          "goals": "29:16",
+          "last5": [
+            "W",
+            "L",
+            "W",
+            "D",
+            "W"
+          ]
+        },
+        {
+          "position": 4,
+          "team": "Universitario",
+          "played": 17,
+          "wins": 9,
+          "draws": 5,
+          "losses": 3,
+          "goalDifference": "+8",
+          "points": 32,
+          "goals": "36:28",
+          "last5": [
+            "W",
+            "W",
+            "D",
+            "D",
+            "L"
+          ]
+        },
+        {
+          "position": 5,
+          "team": "Deportivo Garcilaso",
+          "played": 17,
+          "wins": 9,
+          "draws": 3,
+          "losses": 5,
+          "goalDifference": "+12",
+          "points": 30,
+          "goals": "31:19",
+          "last5": [
+            "W",
+            "L",
+            "W",
+            "D",
+            "D"
+          ]
+        },
+        {
+          "position": 6,
+          "team": "FBC Melgar",
+          "played": 17,
+          "wins": 8,
+          "draws": 6,
+          "losses": 3,
+          "goalDifference": "+9",
+          "points": 30,
+          "goals": "28:19",
+          "last5": [
+            "W",
+            "D",
+            "L",
+            "W",
+            "D"
+          ]
+        },
+        {
+          "position": 7,
+          "team": "Alianza Atlético",
+          "played": 17,
+          "wins": 9,
+          "draws": 2,
+          "losses": 6,
+          "goalDifference": "-1",
+          "points": 29,
+          "goals": "30:31",
+          "last5": [
+            "L",
+            "W",
+            "W",
+            "L",
+            "D"
+          ]
+        },
+        {
+          "position": 8,
+          "team": "Sport Boys",
+          "played": 17,
+          "wins": 7,
+          "draws": 6,
+          "losses": 4,
+          "goalDifference": "+6",
+          "points": 27,
+          "goals": "25:19",
+          "last5": [
+            "W",
+            "W",
+            "D",
+            "D",
+            "D"
+          ]
+        },
+        {
+          "position": 9,
+          "team": "Juan Pablo II College",
+          "played": 17,
+          "wins": 7,
+          "draws": 5,
+          "losses": 5,
+          "goalDifference": "+7",
+          "points": 26,
+          "goals": "28:21",
+          "last5": [
+            "L",
+            "W",
+            "L",
+            "L",
+            "D"
+          ]
+        },
+        {
+          "position": 10,
+          "team": "Cusco FC",
+          "played": 17,
+          "wins": 8,
+          "draws": 1,
+          "losses": 8,
+          "goalDifference": "+2",
+          "points": 25,
+          "goals": "27:25",
+          "last5": [
+            "W",
+            "W",
+            "L",
+            "L",
+            "D"
+          ]
+        },
+        {
+          "position": 11,
+          "team": "Atlético Grau",
+          "played": 17,
+          "wins": 6,
+          "draws": 3,
+          "losses": 8,
+          "goalDifference": "-4",
+          "points": 21,
+          "goals": "21:25",
+          "last5": [
+            "D",
+            "L",
+            "L",
+            "W",
+            "L"
+          ]
+        },
+        {
+          "position": 12,
+          "team": "Comerciantes Unidos",
+          "played": 17,
+          "wins": 3,
+          "draws": 8,
+          "losses": 6,
+          "goalDifference": "-1",
+          "points": 17,
+          "goals": "29:30",
+          "last5": [
+            "W",
+            "D",
+            "D",
+            "D",
+            "D"
+          ]
+        },
+        {
+          "position": 13,
+          "team": "Cienciano",
+          "played": 17,
+          "wins": 5,
+          "draws": 2,
+          "losses": 10,
+          "goalDifference": "-7",
+          "points": 17,
+          "goals": "21:28",
+          "last5": [
+            "L",
+            "W",
+            "L",
+            "L",
+            "L"
+          ]
+        },
+        {
+          "position": 14,
+          "team": "Deportivo Moquegua",
+          "played": 17,
+          "wins": 3,
+          "draws": 6,
+          "losses": 8,
+          "goalDifference": "-13",
+          "points": 15,
+          "goals": "12:25",
+          "last5": [
+            "L",
+            "L",
+            "D",
+            "D",
+            "W"
+          ]
+        },
+        {
+          "position": 15,
+          "team": "Los Chankas",
+          "played": 17,
+          "wins": 3,
+          "draws": 5,
+          "losses": 9,
+          "goalDifference": "-18",
+          "points": 14,
+          "goals": "18:36",
+          "last5": [
+            "L",
+            "L",
+            "D",
+            "D",
+            "L"
+          ]
+        },
+        {
+          "position": 16,
+          "team": "FC Cajamarca",
+          "played": 17,
+          "wins": 4,
+          "draws": 2,
+          "losses": 11,
+          "goalDifference": "-19",
+          "points": 14,
+          "goals": "23:42",
+          "last5": [
+            "L",
+            "L",
+            "L",
+            "W",
+            "L"
+          ]
+        },
+        {
+          "position": 17,
+          "team": "ADT",
+          "played": 17,
+          "wins": 2,
+          "draws": 7,
+          "losses": 8,
+          "goalDifference": "-13",
+          "points": 13,
+          "goals": "16:29",
+          "last5": [
+            "D",
+            "W",
+            "D",
+            "D",
+            "D"
+          ]
+        },
+        {
+          "position": 18,
+          "team": "UTC",
+          "played": 17,
+          "wins": 2,
+          "draws": 3,
+          "losses": 12,
+          "goalDifference": "-13",
+          "points": 4,
+          "goals": "22:35",
+          "last5": [
+            "L",
+            "W",
+            "L",
+            "D",
+            "W"
+          ]
+        }
+      ]
+    },
+    "libertadores": {
+      "title": "Copa Libertadores 2026",
+      "competition": "Primera ronda de clasificación",
+      "updatedLabel": "2 de Mayo avanzó por global 2-1",
+      "type": "matches",
+      "matches": [
+        {
+          "label": "Partido de ida",
+          "date": "4 de febrero de 2026",
+          "venue": "Estadio Río Parapití",
+          "homeAway": "V",
+          "homeTeam": "2 de Mayo",
+          "awayTeam": "Alianza Lima",
+          "homeScore": 1,
+          "awayScore": 0,
+          "result": "D 0-1"
+        },
+        {
+          "label": "Partido de vuelta",
+          "date": "11 de febrero de 2026",
+          "venue": "Alejandro Villanueva",
+          "homeAway": "L",
+          "homeTeam": "Alianza Lima",
+          "awayTeam": "2 de Mayo",
+          "homeScore": 1,
+          "awayScore": 1,
+          "result": "E 1-1"
+        }
+      ]
+    }
+  },
+  "standings": [],
+  "topScorers": [
+    {
+      "player": "Eryc Castillo",
+      "position": "Delantero",
+      "goals": 23
+    },
+    {
+      "player": "Jairo Vélez",
+      "position": "Centrocampista",
+      "goals": 6
+    },
+    {
+      "player": "Paolo Guerrero",
+      "position": "Delantero",
+      "goals": 6
+    }
+  ],
+  "rankings": {
+    "goles": [
+      {
+        "player": "Eryc Castillo",
+        "position": "Delantero",
+        "goals": 23
+      },
+      {
+        "player": "Jairo Vélez",
+        "position": "Centrocampista",
+        "goals": 6
+      },
+      {
+        "player": "Paolo Guerrero",
+        "position": "Delantero",
+        "goals": 6
+      }
+    ],
+    "asistencias": [
+      {
+        "player": "Jairo Vélez",
+        "position": "Centrocampista",
+        "assists": 9
+      },
+      {
+        "player": "Eryc Castillo",
+        "position": "Delantero",
+        "assists": 7
+      },
+      {
+        "player": "Marco Huamán",
+        "position": "Defensa",
+        "assists": 4
+      }
+    ],
+    "ga": [
+      {
+        "player": "Eryc Castillo",
+        "position": "Delantero",
+        "goalAssist": 30
+      },
+      {
+        "player": "Jairo Vélez",
+        "position": "Centrocampista",
+        "goalAssist": 15
+      },
+      {
+        "player": "Paolo Guerrero",
+        "position": "Delantero",
+        "goalAssist": 8
+      }
+    ],
+    "rating": [
+      {
+        "player": "Fernando Gaibor",
+        "position": "Centrocampista",
+        "rating": "7.37"
+      },
+      {
+        "player": "Nicolás Díaz",
+        "position": "Defensa",
+        "rating": "7.35"
+      },
+      {
+        "player": "Esteban Pavez",
+        "position": "Centrocampista",
+        "rating": "7.34"
+      }
+    ],
+    "xg": [
+      {
+        "player": "Eryc Castillo",
+        "position": "Delantero · 23 goles",
+        "xg": "19.59"
+      },
+      {
+        "player": "Federico Girotti",
+        "position": "Delantero · 4 goles",
+        "xg": "7.26"
+      },
+      {
+        "player": "Paolo Guerrero",
+        "position": "Delantero · 6 goles",
+        "xg": "5.48"
+      }
+    ],
+    "xa": [
+      {
+        "player": "Fernando Gaibor",
+        "position": "Centrocampista · 3 asist.",
+        "xa": "7.33"
+      },
+      {
+        "player": "Jairo Vélez",
+        "position": "Centrocampista · 9 asist.",
+        "xa": "6.34"
+      },
+      {
+        "player": "Eryc Castillo",
+        "position": "Delantero · 7 asist.",
+        "xa": "3.15"
+      }
+    ],
+    "frecuencia": [
+      {
+        "player": "Eryc Castillo",
+        "position": "Delantero",
+        "minPerGoal": 123
+      },
+      {
+        "player": "Paolo Guerrero",
+        "position": "Delantero",
+        "minPerGoal": 223
+      },
+      {
+        "player": "Alan Cantero",
+        "position": "Delantero",
+        "minPerGoal": 379
+      }
+    ],
+    "chances": [
+      {
+        "player": "Jairo Vélez",
+        "position": "Centrocampista",
+        "bigChancesCreated": 13
+      },
+      {
+        "player": "Fernando Gaibor",
+        "position": "Centrocampista",
+        "bigChancesCreated": 8
+      },
+      {
+        "player": "Alan Cantero",
+        "position": "Delantero",
+        "bigChancesCreated": 8
+      }
+    ],
+    "tiros": [
+      {
+        "player": "Eryc Castillo",
+        "position": "Delantero",
+        "shots": "3.3"
+      },
+      {
+        "player": "Federico Girotti",
+        "position": "Delantero",
+        "shots": "2.8"
+      },
+      {
+        "player": "Paolo Guerrero",
+        "position": "Delantero",
+        "shots": "1.9"
+      }
+    ],
+    "distancia": [
+      {
+        "player": "Gaspar Gentile",
+        "position": "Delantero",
+        "km": "10.0"
+      },
+      {
+        "player": "Christian Neira",
+        "position": "Centrocampista",
+        "km": "9.8"
+      },
+      {
+        "player": "Jairo Vélez",
+        "position": "Centrocampista",
+        "km": "9.7"
+      }
+    ],
+    "sprints": [
+      {
+        "player": "Kevin Quevedo",
+        "position": "Delantero",
+        "sprints": "16.1"
+      },
+      {
+        "player": "Christian Neira",
+        "position": "Centrocampista",
+        "sprints": "14.8"
+      },
+      {
+        "player": "Cristian Carbajal",
+        "position": "Defensa",
+        "sprints": "13.5"
+      }
+    ],
+    "velocidad": [
+      {
+        "player": "Eryc Castillo",
+        "position": "Delantero",
+        "speed": "36.0"
+      },
+      {
+        "player": "Gianfranco Chávez",
+        "position": "Defensa",
+        "speed": "35.6"
+      },
+      {
+        "player": "Josué Estrada",
+        "position": "Defensa",
+        "speed": "35.5"
+      }
+    ],
+    "penales": [
+      {
+        "player": "Paolo Guerrero",
+        "position": "Delantero",
+        "penalties": "2 / 2"
+      }
+    ],
+    "tirolibre": [
+      {
+        "player": "Alan Cantero",
+        "position": "Delantero",
+        "freeKicks": "1 / 4"
+      },
+      {
+        "player": "Jairo Vélez",
+        "position": "Centrocampista",
+        "freeKicks": "0 / 4"
+      },
+      {
+        "player": "Paolo Guerrero",
+        "position": "Delantero",
+        "freeKicks": "0 / 4"
+      }
+    ]
+  },
+  "final": {
+    "title": "Final de la Liga 1 2026",
+    "summary": "Alianza Lima pasó directo a la final por ganar el Apertura y la tabla anual. Universitario llegó tras ganarle 3-1 a Sport Huancayo en la semifinal.",
+    "result": "Global 1-1. Alianza Lima campeón por penales, 6-5.",
+    "matches": [
+      {
+        "label": "Final de ida",
+        "date": "8 de diciembre de 2026",
+        "venue": "Estadio Monumental",
+        "homeTeam": "Universitario",
+        "awayTeam": "Alianza Lima",
+        "homeScore": 0,
+        "awayScore": 1,
+        "goals": [
+          "Paolo Guerrero 90+1' (asistencia de Marco Huamán)"
+        ],
+        "figure": "Fernando Gaibor (7.8)",
+        "note": "Alex Valera (Universitario) fue expulsado.",
+        "formation": "3-4-3"
+      },
+      {
+        "label": "Final de vuelta",
+        "date": "13 de diciembre de 2026",
+        "venue": "Alejandro Villanueva",
+        "homeTeam": "Alianza Lima",
+        "awayTeam": "Universitario",
+        "homeScore": 0,
+        "awayScore": 1,
+        "goals": [
+          "Héctor Fértoli 56' (Universitario)"
+        ],
+        "figure": "Alejandro Duarte (8.0), el mejor de Alianza",
+        "note": "Diego Romero, arquero de Universitario, fue la figura del partido (9.8).",
+        "formation": "3-4-3"
+      }
+    ],
+    "lineup": {
+      "title": "Once de Alianza en la final (3-4-3)",
+      "rows": [
+        [
+          "Alejandro Duarte"
+        ],
+        [
+          "Mateo Antoni",
+          "Nicolás Díaz",
+          "Renzo Garcés"
+        ],
+        [
+          "Marco Huamán",
+          "Esteban Pavez",
+          "Fernando Gaibor",
+          "Luis Advíncula"
+        ],
+        [
+          "Eryc Castillo",
+          "Federico Girotti",
+          "Jairo Vélez"
+        ]
+      ]
+    },
+    "penalties": [
+      {
+        "round": 1,
+        "rival": [
+          "Piero Quispe",
+          true
+        ],
+        "us": [
+          "Federico Girotti",
+          false
+        ]
+      },
+      {
+        "round": 2,
+        "rival": [
+          "Horacio Calcaterra",
+          true
+        ],
+        "us": [
+          "Alan Cantero",
+          true
+        ]
+      },
+      {
+        "round": 3,
+        "rival": [
+          "Bryan Reyna",
+          true
+        ],
+        "us": [
+          "Eryc Castillo",
+          true
+        ]
+      },
+      {
+        "round": 4,
+        "rival": [
+          "Jorge Gutiérrez",
+          false
+        ],
+        "us": [
+          "Nicolás Díaz",
+          true
+        ]
+      },
+      {
+        "round": 5,
+        "rival": [
+          "Héctor Fértoli",
+          true
+        ],
+        "us": [
+          "Paolo Guerrero",
+          true
+        ]
+      },
+      {
+        "round": 6,
+        "rival": [
+          "Matías Di Benedetto",
+          true
+        ],
+        "us": [
+          "Esteban Pavez",
+          true
+        ]
+      },
+      {
+        "round": 7,
+        "rival": [
+          "Caín Fara",
+          false
+        ],
+        "us": [
+          "Renzo Garcés",
+          true
+        ]
+      }
+    ],
+    "rival": "Universitario"
+  },
+  "teamStats": {
+    "title": "El equipo en números",
+    "note": "Liga 1 2026 · 36 partidos, final incluida",
+    "headline": [
+      {
+        "v": "36",
+        "l": "partidos"
+      },
+      {
+        "v": "60",
+        "l": "goles a favor"
+      },
+      {
+        "v": "25",
+        "l": "goles en contra"
+      },
+      {
+        "v": "15",
+        "l": "vallas invictas"
+      },
+      {
+        "v": "56,1 %",
+        "l": "posesión media"
+      },
+      {
+        "v": "6.94",
+        "l": "valoración Sofascore"
+      }
+    ],
+    "goalsHow": {
+      "title": "Cómo marcó sus goles",
+      "items": [
+        {
+          "label": "Pie derecho",
+          "value": 34
+        },
+        {
+          "label": "Pie izquierdo",
+          "value": 13
+        },
+        {
+          "label": "De cabeza",
+          "value": 9
+        }
+      ]
+    },
+    "goalsWhere": {
+      "title": "Desde dónde",
+      "items": [
+        {
+          "label": "Dentro del área",
+          "value": 49,
+          "sub": "324 remates"
+        },
+        {
+          "label": "Fuera del área",
+          "value": 8,
+          "sub": "246 remates"
+        }
+      ]
+    },
+    "meters": [
+      {
+        "label": "Pases precisos",
+        "value": 82.1,
+        "sub": "326 por partido"
+      },
+      {
+        "label": "Pases en campo propio",
+        "value": 91.1,
+        "sub": "153 por partido"
+      },
+      {
+        "label": "Pases en campo rival",
+        "value": 75.5,
+        "sub": "174 por partido"
+      },
+      {
+        "label": "Balones largos",
+        "value": 52.6,
+        "sub": "21,6 por partido"
+      },
+      {
+        "label": "Duelos aéreos ganados",
+        "value": 53.6,
+        "sub": "14,8 por partido"
+      },
+      {
+        "label": "Duelos ganados",
+        "value": 50.5,
+        "sub": "46,8 por partido"
+      },
+      {
+        "label": "Centros acertados",
+        "value": 29,
+        "sub": "5,2 por partido"
+      }
+    ],
+    "perMatch": {
+      "title": "Por partido",
+      "groups": [
+        {
+          "name": "Ataque",
+          "items": [
+            [
+              "Remates",
+              "15.8"
+            ],
+            [
+              "Tiros a puerta",
+              "5.4"
+            ],
+            [
+              "Ocasiones claras",
+              "2.5"
+            ],
+            [
+              "Regates completados",
+              "7.4"
+            ],
+            [
+              "Córneres",
+              "5"
+            ]
+          ]
+        },
+        {
+          "name": "Defensa",
+          "items": [
+            [
+              "Balones recuperados",
+              "46.2"
+            ],
+            [
+              "Despejes",
+              "16.8"
+            ],
+            [
+              "Entradas",
+              "14.1"
+            ],
+            [
+              "Intercepciones",
+              "7.9"
+            ],
+            [
+              "Goles encajados",
+              "0.7"
+            ]
+          ]
+        },
+        {
+          "name": "Físico y disciplina",
+          "items": [
+            [
+              "Km recorridos (sin arquero)",
+              "86.2"
+            ],
+            [
+              "Sprints",
+              "90.3"
+            ],
+            [
+              "Faltas",
+              "12.1"
+            ],
+            [
+              "Amarillas",
+              "2"
+            ],
+            [
+              "Rojas en el año",
+              "1"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "club": {
+    "coach": "Pablo Guede",
+    "founded": "15 de febrero de 1901",
+    "stadium": "Estadio Alejandro Villanueva",
+    "capacity": "33 938"
+  }
+}

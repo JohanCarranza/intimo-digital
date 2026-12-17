@@ -1,0 +1,309 @@
+{
+  "articles": [
+    {
+      "slug": "fernando-gaibor-quiere-seguir-pese-a-emelec",
+      "destacada": true,
+      "season": "2027",
+      "date": "17 de diciembre de 2026",
+      "category": "Mercado",
+      "title": "Fernando Gaibor quiere seguir en Alianza Lima pese al interés de Emelec",
+      "summary": "Medios ecuatorianos ubican a Emelec tras el volante, pero Gaibor apunta a quedarse. Alianza ya conversa con él para renovarle por una temporada más.",
+      "source": "José Varela, con información de Majo Gavilanes. El interés de Emelec, según medios ecuatorianos",
+      "image": "images/opt/news-fernando-gaibor-emelec-1280.jpg",
+      "imageSmall": "images/opt/news-fernando-gaibor-emelec-640.jpg",
+      "focus": "50% 22%",
+      "players": [
+        "Fernando Gaibor"
+      ],
+      "factsTitle": "El jugador",
+      "facts": [
+        {
+          "l": "Edad",
+          "v": "35 años"
+        },
+        {
+          "l": "Posición",
+          "v": "Mediocampista"
+        },
+        {
+          "l": "Contrato con Alianza",
+          "v": "Hasta el 31/12/2026"
+        },
+        {
+          "l": "Interesado",
+          "v": "Emelec (Ecuador)"
+        },
+        {
+          "l": "Estado",
+          "v": "En conversaciones para renovar, sin firma"
+        }
+      ],
+      "body": [
+        "Fernando Gaibor quiere seguir en Alianza Lima. Así lo informó el periodista José Varela, a partir de datos de su colega ecuatoriana Majo Gavilanes, luego de que en los últimos días se conociera el interés de Emelec por el mediocampista para la temporada 2027.",
+        "Según la información de Varela, Emelec no habría contactado al volante. La prioridad del jugador sería continuar en el equipo íntimo.",
+        {
+          "h": "El interés desde Ecuador"
+        },
+        "En los últimos días, medios ecuatorianos señalaron que el conjunto eléctrico estaría interesado en sumar a Gaibor para 2027. La versión llamó la atención en La Victoria porque el volante tiene contrato con Alianza solo hasta el 31 de diciembre de este año.",
+        {
+          "h": "Alianza mueve ficha"
+        },
+        "Para asegurar su continuidad, Alianza Lima ya mantendría conversaciones con el mediocampista para extender su vínculo por una temporada más. En el club lo consideran una pieza importante del plantel y parte de la columna vertebral del equipo blanquiazul.",
+        {
+          "title": "Gaibor en la Liga 1 2026 · datos de la temporada",
+          "stats": [
+            {
+              "v": "7.37",
+              "l": "valoración media, la mejor del plantel"
+            },
+            {
+              "v": "7.33",
+              "l": "asistencias esperadas (xA), la más alta del equipo"
+            },
+            {
+              "v": "8",
+              "l": "ocasiones claras creadas, segundo del equipo"
+            },
+            {
+              "v": "7.8",
+              "l": "figura de la final de ida ante Universitario"
+            }
+          ]
+        },
+        {
+          "h": "El objetivo: bicampeonato y Libertadores"
+        },
+        "La intención de Gaibor sería seguir en Matute para pelear por el bicampeonato y llegar más lejos en la Copa Libertadores 2027.",
+        "Por ahora no hay renovación firmada. Con el contrato a punto de terminar, la extensión del vínculo es una de las tareas más urgentes de la dirección deportiva para el próximo año."
+      ]
+    },
+    {
+      "slug": "wilder-cartagena-acuerdo-de-palabra-2027",
+      "destacada": false,
+      "season": "2027",
+      "date": "15 de diciembre de 2026",
+      "category": "Mercado",
+      "title": "Wilder Cartagena y Alianza Lima tienen acuerdo de palabra para 2027",
+      "summary": "El volante de 32 años quedó libre tras salir de Orlando City y solo le falta firmar con Alianza. Llegaría después de dos años marcados por una rotura del tendón de Aquiles y una lesión muscular.",
+      "body": [
+        "Wilder Cartagena está cerca de volver a Alianza Lima. El periodista Gerson Cuba informó que el club y el mediocampista tienen un acuerdo de palabra para la temporada 2027: \"Solo resta la firma, que se concretaría pronto\".",
+        "El volante de 32 años quedó libre después de que Orlando City confirmara su salida el 14 de diciembre de 2026, así que Alianza no tendría que negociar ningún traspaso. Medios como El Diez y Líbero también hablan de un acuerdo, aunque hasta el momento no hay comunicado oficial del club ni contrato firmado.",
+        {
+          "h": "Cinco temporadas en Orlando City"
+        },
+        "Orlando City explicó que no ejecutó la opción contractual del jugador para 2027. Ambas partes negociaron una renovación, pero no llegaron a un acuerdo. Su balance en Florida:",
+        {
+          "title": "Balance en Orlando City · 2022-2026",
+          "stats": [
+            {
+              "v": "5",
+              "l": "temporadas"
+            },
+            {
+              "v": "103",
+              "l": "partidos oficiales"
+            },
+            {
+              "v": "80",
+              "l": "como titular"
+            },
+            {
+              "v": "3",
+              "l": "goles"
+            },
+            {
+              "v": "3",
+              "l": "asistencias"
+            },
+            {
+              "v": "1",
+              "l": "título: U.S. Open Cup 2022"
+            }
+          ]
+        },
+        {
+          "h": "Dos años marcados por las lesiones"
+        },
+        "Este es el punto clave de su llegada. En las dos últimas temporadas, Cartagena sufrió dos bajas largas.",
+        {
+          "title": "Dos años de bajas, según Transfermarkt",
+          "timeline": [
+            {
+              "date": "25 ene 2025",
+              "tone": "injury",
+              "title": "Rotura del tendón de Aquiles izquierdo",
+              "text": "En un amistoso de pretemporada ante Atlético Mineiro. Lo operaron el 29 de enero.",
+              "chips": [
+                "339 días de baja",
+                "43 partidos perdidos",
+                "0 partidos oficiales en 2025"
+              ]
+            },
+            {
+              "date": "21 feb 2026",
+              "tone": "injury",
+              "title": "Vuelve y se lesiona el muslo",
+              "text": "Titular ante New York Red Bulls, salió antes del descanso.",
+              "chips": [
+                "66 días de baja",
+                "9 partidos perdidos"
+              ]
+            },
+            {
+              "date": "25 abr 2026",
+              "tone": "return",
+              "title": "Regreso a las canchas",
+              "text": "Entró desde el banco ante DC United."
+            },
+            {
+              "date": "Oct 2026",
+              "tone": "return",
+              "title": "Cuatro partidos casi completos",
+              "text": "90, 85, 90 y 90 minutos ante Columbus Crew, Toronto FC, New York City FC y Charlotte FC."
+            },
+            {
+              "date": "14 dic 2026",
+              "tone": "news",
+              "title": "Orlando City confirma su salida",
+              "text": "No ejecutó la opción contractual para 2027."
+            }
+          ]
+        },
+        {
+          "h": "Su última temporada: de menos a más"
+        },
+        "Por las lesiones, su 2026 fue de minutos limitados. Según OrcaScore, sumó 23 partidos (10 como titular) y 903 minutos, sin goles ni asistencias:",
+        {
+          "bars": {
+            "title": "Minutos en 2026 por torneo",
+            "total": "903 minutos · 23 partidos",
+            "unit": " min",
+            "items": [
+              {
+                "label": "MLS",
+                "sub": "18 PJ · 8 titular",
+                "value": 678
+              },
+              {
+                "label": "Leagues Cup",
+                "sub": "3 PJ · 2 titular",
+                "value": 170
+              },
+              {
+                "label": "U.S. Open Cup",
+                "sub": "2 PJ",
+                "value": 55
+              }
+            ]
+          }
+        },
+        "Lo mejor llegó al cierre del año. En octubre jugó 90 minutos ante Columbus Crew, 85 ante Toronto FC, 90 ante New York City FC y 90 ante Charlotte FC. Su último partido registrado fue el 7 de noviembre: 45 minutos ante New England Revolution.",
+        {
+          "bars": {
+            "title": "Minutos en sus últimos cinco partidos",
+            "unit": "'",
+            "max": 90,
+            "items": [
+              {
+                "label": "Columbus Crew",
+                "sub": "octubre",
+                "value": 90
+              },
+              {
+                "label": "Toronto FC",
+                "sub": "octubre",
+                "value": 85
+              },
+              {
+                "label": "New York City FC",
+                "sub": "octubre",
+                "value": 90
+              },
+              {
+                "label": "Charlotte FC",
+                "sub": "octubre",
+                "value": 90
+              },
+              {
+                "label": "New England Revolution",
+                "sub": "7 de noviembre",
+                "value": 45,
+                "muted": true
+              }
+            ]
+          }
+        },
+        {
+          "h": "Qué le daría al mediocampo blanquiazul"
+        },
+        "Cartagena es un mediocentro defensivo de equilibrio, recuperación y salida limpia. En la MLS 2026 tuvo un 92 % de precisión en el pase, dio 67 pases que rompieron líneas y ganó 45 duelos. Su lugar natural es el de pivote en un 4-3-3 o parte de un doble pivote en un 4-2-3-1, con un compañero de mayor recorrido al lado.",
+        {
+          "title": "MLS 2026",
+          "stats": [
+            {
+              "v": "92 %",
+              "l": "precisión de pase"
+            },
+            {
+              "v": "67",
+              "l": "pases que rompen líneas"
+            },
+            {
+              "v": "45",
+              "l": "duelos ganados"
+            }
+          ]
+        },
+        {
+          "pitch": {
+            "title": "Dónde jugaría",
+            "label": "Cartagena",
+            "formations": [
+              "4-3-3",
+              "4-2-3-1"
+            ],
+            "highlight": {
+              "4-3-3": [
+                5
+              ],
+              "4-2-3-1": [
+                5
+              ]
+            }
+          }
+        },
+        "El fichaje tiene un atractivo deportivo y económico claro: llega libre, conoce el fútbol peruano y tiene experiencia en la MLS y en la selección. La gran pregunta es física. Que haya vuelto a completar partidos de 90 minutos es una buena señal, pero la revisión médica antes de firmar será decisiva, sobre todo por el estado de su tendón de Aquiles."
+      ],
+      "source": "Gerson Cuba. También lo informan El Diez y Líbero. Datos: Orlando City SC, Transfermarkt y OrcaScore. Foto: Orlando City SC",
+      "image": "images/opt/news-wilder-cartagena-1280.jpg",
+      "imageSmall": "images/opt/news-wilder-cartagena-640.jpg",
+      "focus": "45% 25%",
+      "players": [
+        "Wilder Cartagena"
+      ],
+      "factsTitle": "El jugador",
+      "facts": [
+        {
+          "l": "Edad",
+          "v": "32 años"
+        },
+        {
+          "l": "Posición",
+          "v": "Mediocentro defensivo"
+        },
+        {
+          "l": "Último club",
+          "v": "Orlando City (MLS)"
+        },
+        {
+          "l": "Situación",
+          "v": "Libre desde el 14/12/2026"
+        },
+        {
+          "l": "Con Alianza",
+          "v": "Acuerdo de palabra, sin firma"
+        }
+      ]
+    }
+  ]
+}

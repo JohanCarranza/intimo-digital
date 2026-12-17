@@ -1,0 +1,61 @@
+{
+  "season": "2027",
+  "status": "En armado",
+  "note": "Las altas y bajas se marcan apenas son oficiales.",
+  "groups": [
+    {
+      "id": "arquero",
+      "label": "Porteros",
+      "players": [
+        { "name": "Alejandro Duarte", "number": 1 },
+        { "name": "Ángel de la Cruz", "number": 12 },
+        { "name": "Guillermo Viscarra", "number": 23, "photo": "images/opt/player-guillermo-viscarra.jpg" },
+        { "name": "Fabrisio Mesías", "number": 33 }
+      ]
+    },
+    {
+      "id": "defensa",
+      "label": "Defensas",
+      "players": [
+        { "name": "Rait Alarcón", "number": 2 },
+        { "name": "Mateo Antoni", "number": 3 },
+        { "name": "Gianfranco Chávez", "number": 4 },
+        { "name": "Renzo Garcés", "number": 6, "photo": "images/opt/player-renzo-garces.jpg" },
+        { "name": "Marco Huamán", "number": 13, "photo": "images/opt/player-marco-huaman.jpg" },
+        { "name": "D'Alessandro Montenegro", "number": 14 },
+        { "name": "Luis Advíncula", "number": 17, "photo": "images/opt/player-luis-advincula.jpg" },
+        { "name": "Cristian Carbajal", "number": 31 },
+        { "name": "Jhoao Velásquez", "number": 35 },
+        { "name": "Josué Estrada", "number": 77 }
+      ]
+    },
+    {
+      "id": "mediocampista",
+      "label": "Mediocampistas",
+      "players": [
+        { "name": "Esteban Pavez", "number": 5 },
+        { "name": "Fernando Gaibor", "number": 7 },
+        { "name": "Jesús Castillo", "number": 15 },
+        { "name": "Alessandro Burlamaqui", "number": 18 },
+        { "name": "Jairo Vélez", "number": 20, "photo": "images/opt/player-jairo-velez.jpg" },
+        { "name": "Piero Cari", "number": 21 },
+        { "name": "Jean Pierre Archimbaud", "number": 29 },
+        { "name": "Cristian Neira", "number": null }
+      ]
+    },
+    {
+      "id": "delantero",
+      "label": "Delanteros",
+      "players": [
+        { "name": "Eryc Castillo", "number": 8, "photo": "images/opt/player-eryc-castillo.jpg" },
+        { "name": "Luis Ramos", "number": 9 },
+        { "name": "Alan Cantero", "number": 11 },
+        { "name": "Gaspar Gentile", "number": 25 },
+        { "name": "Kevin Quevedo", "number": 27 },
+        { "name": "Geray Motta", "number": 30 },
+        { "name": "Paolo Guerrero", "number": 34, "photo": "images/opt/player-paolo-guerrero.jpg" },
+        { "name": "Federico Girotti", "number": 99 }
+      ]
+    }
+  ]
+}

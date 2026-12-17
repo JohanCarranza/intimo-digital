@@ -1,0 +1,71 @@
+{
+  "articles": [
+    {
+      "slug": "gremio-sin-oferta-por-renzo-garces",
+      "category": "Mercado",
+      "title": "Gremio no ha presentado oferta por Renzo Garcés",
+      "summary": "Por ahora, está previsto que el central esté presente en el amistoso ante Deportivo Cali.",
+      "body": [
+        "Hasta el momento, Gremio no ha presentado ninguna oferta a Alianza Lima por Renzo Garcés.",
+        "Por ahora, está previsto que el defensor esté presente en el amistoso ante Deportivo Cali del 12 de julio."
+      ],
+      "source": "Gerson Cuba",
+      "image": "images/opt/news-garces.jpg",
+      "focus": "50% 20%",
+      "players": [
+        "Renzo Garcés"
+      ],
+      "season": "2026"
+    },
+    {
+      "slug": "alianza-vs-deportivo-cali-amistoso",
+      "destacada": true,
+      "category": "Partidos",
+      "title": "Alianza Lima enfrentará a Deportivo Cali en amistoso previo al Clausura",
+      "summary": "El partido se jugará el 12 de julio en Matute y está previsto que sea con público.",
+      "body": [
+        "El partido se jugará el 12 de julio en Matute y está previsto que sea con público.",
+        "El amistoso servirá como preparación previa al Torneo Clausura."
+      ],
+      "source": "@kevin23pacheco",
+      "image": "images/opt/news-alianza-cali.jpg",
+      "focus": "50% 22%",
+      "players": [],
+      "season": "2026"
+    },
+    {
+      "slug": "cristian-neira-vuelve-a-alianza",
+      "category": "Mercado",
+      "title": "Cristian Neira vuelve a Alianza Lima",
+      "summary": "El volante retorna tras su paso por Atlético Grau y se incorporará al plantel por pedido del área deportiva.",
+      "body": [
+        "El volante retorna tras su paso por Atlético Grau y se incorporará al plantel por pedido del área deportiva.",
+        "Está citado este lunes en EGB."
+      ],
+      "source": "@kevin23pacheco",
+      "image": "images/opt/news-neira.jpg",
+      "focus": "50% 35%",
+      "players": [
+        "Cristian Neira"
+      ],
+      "season": "2026"
+    },
+    {
+      "slug": "sin-conversaciones-oficiales-por-mateo-antoni",
+      "category": "Mercado",
+      "title": "Alianza Lima aún no inicia conversaciones oficiales por Mateo Antoni",
+      "summary": "Desde Argentinos Juniors están dispuestos a escuchar una propuesta por el defensor.",
+      "body": [
+        "Desde Argentinos Juniors están dispuestos a escuchar una propuesta por el defensor.",
+        "Por ahora no hay conversaciones oficiales entre Alianza Lima y el club argentino por Mateo Antoni."
+      ],
+      "source": "@gersoncuba2603",
+      "image": "images/opt/news-antoni.jpg",
+      "focus": "50% 30%",
+      "players": [
+        "Mateo Antoni"
+      ],
+      "season": "2026"
+    }
+  ]
+}

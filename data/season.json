@@ -1,0 +1,27 @@
+{
+  "current": "2027",
+  "phase": "Pretemporada",
+  "seasons": {
+    "2026": {
+      "label": "Temporada 2026",
+      "status": "Archivo",
+      "summary": "Campeón de la Liga 1 2026. Ganó el Apertura con 40 puntos, terminó primero en la tabla anual con 72 y le ganó la final a Universitario por penales, 6-5.",
+      "champion": true
+    },
+    "2027": {
+      "label": "Temporada 2027",
+      "status": "Por iniciar",
+      "summary": "La Liga 1 2027 todavía no empieza. La tabla, los resultados y los líderes aparecen aquí con la primera fecha.",
+      "competitions": [
+        {
+          "name": "Liga 1 2027",
+          "status": "Calendario por confirmar"
+        },
+        {
+          "name": "Copa internacional 2027",
+          "status": "Por confirmar"
+        }
+      ]
+    }
+  }
+}
