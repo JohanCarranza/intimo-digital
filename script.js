@@ -812,16 +812,89 @@ function render() {
     }, { once: true }));
 }
 
+/* ---------- movimiento: transiciones entre páginas ---------- */
+
+const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
+const canMorph = () => !!document.startViewTransition && !reduceMotion.matches;
+// Imagen de la tarjeta que se tocó: viaja hasta la foto grande de la página siguiente.
+let tappedImg = null;
+document.addEventListener("click", e => {
+    const a = e.target.closest("a[href^='#/noticia/'], a[href^='#/jugador/']");
+    tappedImg = a?.querySelector(".ph img, .pc-ph img") || null;
+}, true);
+
+const DETAIL_ART = ".av-art img, .ph-article img, .profile-ph img";
+const clearMorph = () => document.querySelectorAll("[style*='view-transition-name']").forEach(el => el.style.viewTransitionName = "");
+
 let lastPath = null;
 function onRoute() {
     const path = location.hash.split("?")[0];
-    render();
-    if (path !== lastPath) {
-        window.scrollTo(0, 0);
-        if (lastPath !== null) app.focus({ preventScroll: true });
-    }
+    const changed = path !== lastPath;
+    const prev = lastPath;
+    const swap = () => {
+        render();
+        if (changed) {
+            window.scrollTo(0, 0);
+            if (prev !== null) app.focus({ preventScroll: true });
+        }
+        afterRender();
+    };
     lastPath = path;
+    if (prev === null || !canMorph()) return swap();
+
+    // Ida: la imagen tocada. Vuelta: la foto grande de la nota o del jugador.
+    clearMorph();
+    const from = tappedImg?.isConnected ? tappedImg : app.querySelector(DETAIL_ART);
+    tappedImg = null;
+    if (from && changed) from.style.viewTransitionName = "art";
+    document.documentElement.dataset.nav = from && changed ? "morph" : "fade";
+    const t = document.startViewTransition(() => {
+        swap();
+        if (!from || !changed) return;
+        const to = app.querySelector(DETAIL_ART) || [...app.querySelectorAll(`a[href="${prev}"] img`)].find(i => i.closest(".ph, .pc-ph"));
+        if (to) to.style.viewTransitionName = "art";
+    });
+    t.finished.finally(() => { clearMorph(); delete document.documentElement.dataset.nav; });
 }
+
+/* ---------- movimiento: lo que aparece al bajar ---------- */
+
+// Cifras que cuentan desde 0 y barras que crecen recién cuando entran en pantalla.
+const seen = new IntersectionObserver(entries => entries.forEach(en => {
+    if (!en.isIntersecting) return;
+    seen.unobserve(en.target);
+    en.target.classList.add("in");
+    en.target.querySelectorAll("[data-count]").forEach(countUp);
+}), { rootMargin: "0px 0px -8% 0px" });
+
+function countUp(el) {
+    const m = el.dataset.count.match(/^(\d+)([.,]\d+)?(.*)$/);
+    if (!m || reduceMotion.matches) return;
+    const sep = m[2]?.[0] || "", dec = m[2] ? m[2].length - 1 : 0;
+    const target = parseFloat(m[1] + (m[2] ? "." + m[2].slice(1) : ""));
+    const t0 = performance.now(), dur = 900;
+    const tick = now => {
+        const p = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+        el.textContent = (target * e).toFixed(dec).replace(".", sep || ".") + m[3];
+        if (p < 1) requestAnimationFrame(tick); else el.textContent = el.dataset.count;
+    };
+    requestAnimationFrame(tick);
+}
+
+function afterRender() {
+    app.querySelectorAll(".viz-stats dd, .facts dd:not(.dd-sm), .kv dd, .fm-score strong").forEach(el => {
+        if (/^\d+([.,]\d+)?(\s?%)?$/.test(el.textContent.trim())) el.dataset.count = el.textContent.trim();
+    });
+    app.querySelectorAll(".viz, .perf-bars, .leaders, .viz-stats, .facts, .kv, .champ").forEach(el => seen.observe(el));
+    // Las tarjetas entran en cascada al cambiar de página.
+    app.querySelectorAll(".grid-3 > *, .grid-4 > *, .grid-squad > *, .grid-panels > *").forEach((el, i) => el.style.setProperty("--i", Math.min(i, 8)));
+}
+
+/* ---------- cabecera que se despega al bajar ---------- */
+const topBar = document.querySelector(".top");
+const onScroll = () => topBar?.classList.toggle("scrolled", window.scrollY > 8);
+addEventListener("scroll", onScroll, { passive: true });
+onScroll();
 
 /* ---------- tema ---------- */
 

@@ -793,3 +793,83 @@ a.person:hover strong { text-decoration: underline; text-underline-offset: 3px; 
     .news-lead-v .ph { max-width: none; }
 }
 @media (max-width: 760px) { .av-art { width: calc(100% + var(--gutter) * 2); margin-inline: calc(var(--gutter) * -1); border-radius: 0; } }
+
+/* ---------- movimiento: transiciones entre páginas (View Transitions) ---------- */
+::view-transition-old(root) { animation: vt-out 180ms var(--ease-ui) both; }
+::view-transition-new(root) { animation: vt-in 420ms var(--ease-enter) both; }
+::view-transition-group(art) { animation-duration: 520ms; animation-timing-function: var(--ease-enter); }
+::view-transition-old(art), ::view-transition-new(art) { animation-duration: 520ms; height: 100%; object-fit: cover; }
+.top { view-transition-name: top; }
+.tabbar { view-transition-name: tabbar; }
+::view-transition-group(top), ::view-transition-group(tabbar) { animation: none; }
+@keyframes vt-out { to { opacity: 0; } }
+@keyframes vt-in { from { opacity: 0; transform: translateY(12px); } }
+
+/* las tarjetas entran en cascada */
+#app .grid-3 > *, #app .grid-4 > *, #app .grid-squad > *, #app .grid-panels > * {
+    animation: rise 640ms var(--ease-enter) both; animation-delay: calc(var(--i, 0) * 55ms + 80ms);
+}
+
+/* barras y gráficos: crecen al entrar en pantalla */
+.bar-fill, .lead-bar::after, .stack span { animation-play-state: paused; }
+.in .bar-fill, .in .lead-bar::after, .in .stack span, .in.leaders .lead-bar::after, .perf-bars.in .stack span { animation-play-state: running; }
+.in .stack span:nth-child(2) { animation-delay: 120ms; }
+.in .stack span:nth-child(3) { animation-delay: 240ms; }
+.leaders li:nth-child(2) .lead-bar::after, .viz-bars li:nth-child(2) .bar-fill { animation-delay: 90ms; }
+.leaders li:nth-child(3) .lead-bar::after, .viz-bars li:nth-child(3) .bar-fill { animation-delay: 180ms; }
+.viz-bars li:nth-child(4) .bar-fill { animation-delay: 270ms; }
+.viz-bars li:nth-child(5) .bar-fill { animation-delay: 360ms; }
+.viz-bars li:nth-child(n+6) .bar-fill { animation-delay: 420ms; }
+.viz-timeline li { opacity: 0; transform: translateX(-8px); transition: opacity 500ms var(--ease-enter), transform 500ms var(--ease-enter); }
+.viz-timeline.in li { opacity: 1; transform: none; }
+.viz-timeline.in li:nth-child(2) { transition-delay: 120ms; }
+.viz-timeline.in li:nth-child(3) { transition-delay: 240ms; }
+.viz-timeline.in li:nth-child(4) { transition-delay: 360ms; }
+.viz-timeline.in li:nth-child(5) { transition-delay: 480ms; }
+.pk-list li { opacity: 0; transform: translateY(6px); transition: opacity 400ms var(--ease-enter), transform 400ms var(--ease-enter); }
+.viz-pk.in .pk-list li { opacity: 1; transform: none; }
+.viz-pk.in .pk-list li:nth-child(2) { transition-delay: 140ms; }
+.viz-pk.in .pk-list li:nth-child(3) { transition-delay: 280ms; }
+.viz-pk.in .pk-list li:nth-child(4) { transition-delay: 420ms; }
+.viz-pk.in .pk-list li:nth-child(5) { transition-delay: 560ms; }
+.viz-pk.in .pk-list li:nth-child(6) { transition-delay: 700ms; }
+.viz-pk.in .pk-list li:nth-child(7) { transition-delay: 840ms; }
+.viz-pk.in .pk-list li:last-child { animation: pk-win 900ms var(--ease-enter) 1100ms both; }
+@keyframes pk-win { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--win) 45%, transparent); } 100% { box-shadow: 0 0 0 10px transparent; } }
+
+/* ---------- movimiento: tarjetas y fotos ---------- */
+.pc { transition: transform 260ms var(--ease-ui), box-shadow 260ms var(--ease-ui), border-color 260ms var(--ease-ui); }
+.pc:hover { box-shadow: 0 14px 30px -18px rgba(16,24,39,.45); }
+.cutout img { transition: transform 600ms var(--ease-enter); transform-origin: 50% 100%; }
+.pc:hover .cutout img, .profile-ph.cutout:hover img { transform: translateY(-3px) scale(1.04); }
+.cut-bg span { transition: transform 900ms var(--ease-enter), color 600ms; }
+.pc:hover .cut-bg span:nth-child(odd), .profile-ph.cutout:hover .cut-bg span:nth-child(odd) { transform: translateX(-7%); }
+.pc:hover .cut-bg span:nth-child(even), .profile-ph.cutout:hover .cut-bg span:nth-child(even) { transform: translateX(7%); }
+.pc:hover .pc-num { color: var(--accent); }
+
+/* tarjeta de noticia vertical: la foto se acerca y aparece "Leer la nota" */
+.card-v .ph, .news-lead-v .ph, .hero-news-v .ph { position: relative; }
+.card-v .ph::after { content: "Leer la nota  →"; position: absolute; left: 12px; bottom: 12px; padding: 8px 14px; border-radius: 999px; background: #fff; color: #101827; font-size: 14px; font-weight: 600; opacity: 0; transform: translateY(8px); transition: opacity 260ms var(--ease-ui), transform 360ms var(--ease-enter); }
+.card-v .card-link:hover .ph::after { opacity: 1; transform: none; }
+.card-link .ph img, .hero-news .ph img { transition: transform 700ms var(--ease-enter); }
+.card-link:hover .ph img, .hero-news a:hover .ph img { transform: scale(1.04); }
+
+/* cabecera: al bajar toma un fondo translúcido con sombra */
+.top { transition: background-color 300ms var(--ease-ui), box-shadow 300ms var(--ease-ui), border-color 300ms; }
+.top.scrolled { background: color-mix(in srgb, var(--bg) 82%, transparent); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); box-shadow: 0 6px 24px -18px rgba(16,24,39,.5); border-bottom-color: transparent; }
+
+/* enlaces del menú: la raya se dibuja */
+.nav a { position: relative; }
+
+/* filtros y pestañas: el seleccionado cambia con suavidad */
+.seg a, .tabs a { transition: background-color 220ms var(--ease-ui), color 220ms var(--ease-ui), transform 120ms var(--ease-ui); }
+.seg a:active, .tabs a:active { transform: scale(.96); }
+
+@media (hover: none) {
+    .pc:hover .cutout img, .pc:hover .cut-bg span, .card-link:hover .ph img { transform: none; }
+    .card-v .ph::after { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+    ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+    .viz-timeline li, .pk-list li { opacity: 1; transform: none; }
+}
