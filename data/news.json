@@ -1,8 +1,111 @@
 {
   "articles": [
     {
-      "slug": "fernando-gaibor-quiere-seguir-pese-a-emelec",
+      "slug": "paolo-guerrero-quiere-seguir-jugando",
       "destacada": true,
+      "season": "2027",
+      "date": "21 de diciembre de 2026",
+      "category": "Mercado",
+      "title": "Paolo Guerrero quiere seguir jugando y Alianza Lima espera su decisión",
+      "summary": "El 'Depredador', campeón con Alianza Lima, está de vacaciones y quiere seguir en actividad. En el club esperan que se pronuncie y aceptarán lo que decida.",
+      "source": "Gerson Cuba (periodista)",
+      "image": "images/opt/news-paolo-guerrero-quiere-seguir-v.jpg",
+      "imageSmall": "images/opt/news-paolo-guerrero-quiere-seguir-v-480.jpg",
+      "imageVertical": "images/opt/news-paolo-guerrero-quiere-seguir-v.jpg",
+      "imageVerticalSmall": "images/opt/news-paolo-guerrero-quiere-seguir-v-480.jpg",
+      "players": [
+        "Paolo Guerrero"
+      ],
+      "factsTitle": "El jugador",
+      "facts": [
+        {
+          "l": "Edad",
+          "v": "42 años"
+        },
+        {
+          "l": "Posición",
+          "v": "Delantero centro"
+        },
+        {
+          "l": "Situación",
+          "v": "De vacaciones tras el título"
+        },
+        {
+          "l": "Con Alianza",
+          "v": "El club espera su decisión"
+        }
+      ],
+      "body": [
+        "Paolo Guerrero quiere seguir jugando al fútbol. Así lo informó el periodista Gerson Cuba sobre el futuro del delantero, que acaba de salir campeón con Alianza Lima.",
+        "Por ahora, el 'Depredador' está de vacaciones. Será a su regreso cuando se espera que comunique qué hará la próxima temporada.",
+        {
+          "title": "Guerrero en la Liga 1 2026 · datos de la temporada",
+          "stats": [
+            {
+              "v": "6",
+              "l": "goles, segundo goleador del equipo junto a Jairo Vélez"
+            },
+            {
+              "v": "223",
+              "l": "minutos por gol, segundo mejor del plantel"
+            },
+            {
+              "v": "2/2",
+              "l": "penales convertidos en el torneo"
+            },
+            {
+              "v": "90+1'",
+              "l": "su gol le dio la final de ida ante Universitario"
+            }
+          ]
+        },
+        {
+          "h": "Alianza Lima espera su respuesta"
+        },
+        "Según la información de Cuba, en el club blanquiazul esperan que el atacante se pronuncie. La postura de Alianza es clara: está dispuesto a aceptar lo que decida Guerrero.",
+        "La decisión queda en manos del goleador, que tras el título tiene la última palabra sobre su continuidad."
+      ]
+    },
+    {
+      "slug": "rodrigo-vilca-interesa-en-alianza-2027",
+      "destacada": false,
+      "season": "2027",
+      "date": "21 de diciembre de 2026",
+      "category": "Rumor",
+      "title": "Rodrigo Vilca interesa en Alianza Lima para la temporada 2027",
+      "summary": "El volante viene de una buena temporada en Comerciantes Unidos y es del gusto del comando técnico blanquiazul.",
+      "source": "Marcello Merizalde (periodista)",
+      "image": "images/opt/news-rodrigo-vilca-rumor-v.jpg",
+      "imageSmall": "images/opt/news-rodrigo-vilca-rumor-v-480.jpg",
+      "imageVertical": "images/opt/news-rodrigo-vilca-rumor-v.jpg",
+      "imageVerticalSmall": "images/opt/news-rodrigo-vilca-rumor-v-480.jpg",
+      "players": [
+        "Rodrigo Vilca"
+      ],
+      "factsTitle": "El jugador",
+      "facts": [
+        {
+          "l": "Posición",
+          "v": "Volante"
+        },
+        {
+          "l": "Club en 2026",
+          "v": "Comerciantes Unidos"
+        },
+        {
+          "l": "Estado",
+          "v": "Interés, sin oferta formal"
+        }
+      ],
+      "body": [
+        "Rodrigo Vilca aparece en el radar de Alianza Lima para la temporada 2027. Así lo informó el periodista Marcello Merizalde: el volante es del gusto del comando técnico blanquiazul.",
+        "Vilca viene de una buena temporada con Comerciantes Unidos. Ese rendimiento llamó la atención en La Victoria de cara a la planificación del próximo año.",
+        "Por ahora se trata de un interés. No se ha informado de una oferta formal ni de negociaciones con el jugador o con su club."
+      ]
+    },
+    {
+      "slug": "fernando-gaibor-quiere-seguir-pese-a-emelec",
+      "destacada": false,
       "season": "2027",
       "date": "17 de diciembre de 2026",
       "category": "Mercado",
@@ -75,7 +178,9 @@
         },
         "La intención de Gaibor sería seguir en Matute para pelear por el bicampeonato y llegar más lejos en la Copa Libertadores 2027.",
         "Por ahora no hay renovación firmada. Con el contrato a punto de terminar, la extensión del vínculo es una de las tareas más urgentes de la dirección deportiva para el próximo año."
-      ]
+      ],
+      "imageVertical": "images/opt/news-fernando-gaibor-emelec-v.jpg",
+      "imageVerticalSmall": "images/opt/news-fernando-gaibor-emelec-v-480.jpg"
     },
     {
       "slug": "wilder-cartagena-acuerdo-de-palabra-2027",
@@ -303,7 +408,9 @@
           "l": "Con Alianza",
           "v": "Acuerdo de palabra, sin firma"
         }
-      ]
+      ],
+      "imageVertical": "images/opt/news-wilder-cartagena-v.jpg",
+      "imageVerticalSmall": "images/opt/news-wilder-cartagena-v-480.jpg"
     }
   ]
 }

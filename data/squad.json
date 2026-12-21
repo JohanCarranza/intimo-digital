@@ -20,7 +20,7 @@
         { "name": "Rait Alarcón", "number": 2 },
         { "name": "Mateo Antoni", "number": 3 },
         { "name": "Gianfranco Chávez", "number": 4 },
-        { "name": "Renzo Garcés", "number": 6, "photo": "images/opt/player-renzo-garces.jpg" },
+        { "name": "Renzo Garcés", "number": 6, "photo": "images/opt/player-renzo-garces.webp" },
         { "name": "Marco Huamán", "number": 13, "photo": "images/opt/player-marco-huaman.webp" },
         { "name": "D'Alessandro Montenegro", "number": 14 },
         { "name": "Luis Advíncula", "number": 17, "photo": "images/opt/player-luis-advincula.webp" },
@@ -33,10 +33,10 @@
       "id": "mediocampista",
       "label": "Mediocampistas",
       "players": [
-        { "name": "Esteban Pavez", "number": 5 },
-        { "name": "Fernando Gaibor", "number": 7 },
-        { "name": "Jesús Castillo", "number": 15 },
-        { "name": "Alessandro Burlamaqui", "number": 18 },
+        { "name": "Esteban Pavez", "number": 5, "photo": "images/opt/player-esteban-pavez.webp" },
+        { "name": "Fernando Gaibor", "number": 7, "photo": "images/opt/player-fernando-gaibor.webp" },
+        { "name": "Jesús Castillo", "number": 15, "photo": "images/opt/player-jesus-castillo.webp" },
+        { "name": "Alessandro Burlamaqui", "number": 18, "photo": "images/opt/player-alessandro-burlamaqui.webp" },
         { "name": "Jairo Vélez", "number": 20, "photo": "images/opt/player-jairo-velez.webp" },
         { "name": "Piero Cari", "number": 21 },
         { "name": "Jean Pierre Archimbaud", "number": 29 },
@@ -48,13 +48,13 @@
       "label": "Delanteros",
       "players": [
         { "name": "Eryc Castillo", "number": 8, "photo": "images/opt/player-eryc-castillo.webp" },
-        { "name": "Luis Ramos", "number": 9 },
+        { "name": "Luis Ramos", "number": 9, "photo": "images/opt/player-luis-ramos.webp" },
         { "name": "Alan Cantero", "number": 11 },
         { "name": "Gaspar Gentile", "number": 25 },
         { "name": "Kevin Quevedo", "number": 27 },
         { "name": "Geray Motta", "number": 30 },
         { "name": "Paolo Guerrero", "number": 34, "photo": "images/opt/player-paolo-guerrero.webp" },
-        { "name": "Federico Girotti", "number": 99 }
+        { "name": "Federico Girotti", "number": 99, "photo": "images/opt/player-federico-girotti.webp" }
       ]
     }
   ]

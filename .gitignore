@@ -23,3 +23,7 @@ images/*.jpg
 # Enlaces a archivos privados de Google Drive
 data/drive-stats-sheet.json
 data/excel-source.json
+
+# Editables PSD y biblioteca de recursos maestros (pesados, nunca se suben)
+EDITABLES INTIMO DIGITAL/
+BIBLIOTECA/

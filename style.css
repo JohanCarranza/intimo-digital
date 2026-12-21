@@ -755,3 +755,41 @@ a.person:hover strong { text-decoration: underline; text-underline-offset: 3px; 
 .profile-ph.cutout .cut-bg { font-size: 17cqi; }
 .face.cutout { background: linear-gradient(180deg, #2a4fae, #0b1838); }
 .face.cutout img { object-position: 50% 8%; }
+
+/* ---------- noticias con arte vertical (3:4) ---------- */
+.ph-v { aspect-ratio: 3 / 4; }
+.ph-v img { object-position: 50% 0; }
+
+/* inicio: arte vertical + texto al lado */
+.hero-news-v a { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(20px, 2.6vw, 36px); align-items: end; }
+.hero-news-v .ph-hero { aspect-ratio: 3 / 4; }
+.hero-news-tx { display: grid; gap: 14px; align-content: end; }
+.hero-news-sum { color: var(--muted); font-size: 16px; line-height: 1.55; }
+
+/* listado: principal en vertical y tarjetas tipo feed */
+.news-lead-v .card-link { grid-template-columns: minmax(0, 4fr) minmax(0, 6fr); align-items: end; }
+.news-lead-v .ph { aspect-ratio: 3 / 4; max-width: 460px; }
+.card-v .ph { aspect-ratio: 3 / 4; }
+
+/* nota: arte fijo a la izquierda, texto a la derecha */
+.av-grid { display: grid; grid-template-columns: minmax(280px, 420px) minmax(0, 720px); justify-content: space-between; gap: 40px 64px; align-items: start; margin-top: 8px; }
+.av-side { position: sticky; top: 92px; display: grid; gap: 24px; }
+.av-art { border-radius: var(--r-l); width: min(100%, calc((100vh - 220px) * .75)); }
+.av-main .article-head { max-width: none; }
+.av-main .article-head h1 { font-size: clamp(34px, 4vw, 56px); }
+.av-facts { margin: 28px 0 36px; }
+.av-facts .rail-facts { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); column-gap: 24px; }
+.av-main .rail-source { margin-top: 40px; }
+@media (max-width: 1000px) {
+    .av-grid { grid-template-columns: minmax(0, 1fr); }
+    .av-side { display: contents; }
+    .av-art { order: 0; }
+    .av-main { order: 1; }
+    .av-side > .rail-block { order: 2; }
+    .av-art { width: min(100%, 520px); }
+}
+@media (max-width: 860px) {
+    .hero-news-v a, .news-lead-v .card-link { grid-template-columns: minmax(0, 1fr); }
+    .news-lead-v .ph { max-width: none; }
+}
+@media (max-width: 760px) { .av-art { width: calc(100% + var(--gutter) * 2); margin-inline: calc(var(--gutter) * -1); border-radius: 0; } }

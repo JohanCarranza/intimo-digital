@@ -186,11 +186,16 @@ const head = (title, link = "", linkText = "", sub = "") => `
         ${link ? `<a class="more" href="${link}">${linkText}${arrow}</a>` : ""}
     </div>`;
 
+// Arte vertical de Instagram (3:4) cuando existe; si no, la foto horizontal.
+const hasV = a => !!a?.imageVertical;
+
 function newsCard(a) {
     return `
-    <article class="card">
+    <article class="card${hasV(a) ? " card-v" : ""}">
         <a class="card-link" href="#/noticia/${a.slug}">
-            <span class="ph"><img src="${esc(a.imageSmall || a.image)}" alt="" loading="lazy" decoding="async" width="480" height="360" style="object-position:${esc(a.focus || "50% 30%")}"></span>
+            <span class="ph${hasV(a) ? " ph-v" : ""}">${hasV(a)
+                ? `<img src="${esc(a.imageVerticalSmall || a.imageVertical)}" alt="" loading="lazy" decoding="async" width="480" height="640">`
+                : `<img src="${esc(a.imageSmall || a.image)}" alt="" loading="lazy" decoding="async" width="480" height="360" style="object-position:${esc(a.focus || "50% 30%")}">`}</span>
             <span class="meta"><span class="cat">${esc(a.category)}</span>${a.season ? `<span>${esc(a.season)}</span>` : ""}</span>
             <h3>${esc(a.title)}</h3>
             <p>${esc(a.summary)}</p>
@@ -201,9 +206,11 @@ function newsCard(a) {
 // Nota principal del listado: foto grande a la izquierda y texto a la derecha.
 function newsLead(a) {
     return `
-    <article class="card news-lead">
+    <article class="card news-lead${hasV(a) ? " news-lead-v" : ""}">
         <a class="card-link" href="#/noticia/${a.slug}">
-            <span class="ph"><img src="${esc(a.image)}" alt="" decoding="async" width="1280" height="800" style="object-position:${esc(a.focus || "50% 30%")}"></span>
+            <span class="ph${hasV(a) ? " ph-v" : ""}">${hasV(a)
+                ? `<img src="${esc(a.imageVertical)}" alt="" decoding="async" width="900" height="1200">`
+                : `<img src="${esc(a.image)}" alt="" decoding="async" width="1280" height="800" style="object-position:${esc(a.focus || "50% 30%")}">`}</span>
             <span class="news-lead-tx">
                 <span class="meta"><span class="cat">${esc(a.category)}</span>${a.date ? `<span>${esc(a.date)}</span>` : ""}</span>
                 <h2>${esc(a.title)}</h2>
@@ -282,11 +289,16 @@ function viewHome() {
             </dl>
         </div>
         ${lead ? `
-        <article class="hero-news">
+        <article class="hero-news${hasV(lead) ? " hero-news-v" : ""}">
             <a href="#/noticia/${lead.slug}">
-                <span class="ph ph-hero"><img src="${esc(lead.image)}" alt="" fetchpriority="high" decoding="async" width="960" height="720" style="object-position:${esc(lead.focus || "50% 30%")}"></span>
-                <span class="meta"><span class="cat">${esc(lead.category)}</span><span>Última nota</span></span>
-                <h2>${esc(lead.title)}</h2>
+                <span class="ph ph-hero${hasV(lead) ? " ph-v" : ""}">${hasV(lead)
+                    ? `<img src="${esc(lead.imageVertical)}" alt="" fetchpriority="high" decoding="async" width="900" height="1200">`
+                    : `<img src="${esc(lead.image)}" alt="" fetchpriority="high" decoding="async" width="960" height="720" style="object-position:${esc(lead.focus || "50% 30%")}">`}</span>
+                <span class="hero-news-tx">
+                    <span class="meta"><span class="cat">${esc(lead.category)}</span><span>Última nota</span></span>
+                    <h2>${esc(lead.title)}</h2>
+                    ${hasV(lead) ? `<span class="hero-news-sum">${esc(lead.summary)}</span><span class="read-more">Leer la nota<svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></span>` : ""}
+                </span>
             </a>
         </article>` : `
         <aside class="hero-season" aria-label="Temporada ${esc(y)}">
@@ -431,6 +443,7 @@ function viewArticle(slug) {
     const body = Array.isArray(a.body) ? a.body : [a.body];
     const more = state.news.filter(n => n !== a).slice(0, 3);
     const people = (a.players || []).map(n => findPlayer(n) || { name: n });
+    if (hasV(a)) return articleVertical(a, body, people, more);
     return `
     <article class="wrap article">
         <a class="back" href="#/noticias"><svg class="arr arr-l" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H4M7.5 4.5 4 8l3.5 3.5"/></svg>Noticias</a>
@@ -450,6 +463,31 @@ function viewArticle(slug) {
         </div>
     </article>
     ${more.length ? `<section class="band wrap">${head("Sigue leyendo")}<div class="grid-3">${more.map(newsCard).join("")}</div></section>` : ""}`;
+}
+
+function articleVertical(a, body, people, more) {
+    const facts = (a.facts || []).length ? `<section class="rail-card av-facts"><p class="kicker">${esc(a.factsTitle || "En corto")}</p><dl class="rail-facts">${a.facts.map(f => `<div><dt>${esc(f.l)}</dt><dd>${esc(f.v)}</dd></div>`).join("")}</dl></section>` : "";
+    return `
+    <article class="wrap article article-v">
+        <a class="back" href="#/noticias"><svg class="arr arr-l" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H4M7.5 4.5 4 8l3.5 3.5"/></svg>Noticias</a>
+        <div class="av-grid">
+            <aside class="av-side">
+                <div class="ph ph-v av-art"><img src="${esc(a.imageVertical)}" alt="${esc(a.title)}" decoding="async" width="900" height="1200"></div>
+                ${people.length ? `<section class="rail-block"><p class="kicker">En esta nota</p>${people.map(p => personLink(p.name, p.position)).join("")}</section>` : ""}
+            </aside>
+            <div class="av-main">
+                <header class="article-head">
+                    <p class="meta"><span class="cat">${esc(a.category)}</span>${a.date ? `<span>${esc(a.date)}</span>` : ""}</p>
+                    <h1>${esc(a.title)}</h1>
+                    ${a.summary && a.summary !== body.find(x => typeof x === "string") ? `<p class="dek">${esc(a.summary)}</p>` : ""}
+                </header>
+                ${facts}
+                <div class="prose">${body.map(renderBlock).join("")}</div>
+                <section class="rail-block rail-source"><p class="kicker">Fuentes</p><p>${esc(a.source)}</p></section>
+            </div>
+        </div>
+    </article>
+    ${more.length ? `<section class="band wrap">${head("Sigue leyendo")}<div class="grid-3 grid-news">${more.map(newsCard).join("")}</div></section>` : ""}`;
 }
 
 function viewSquad(params) {
